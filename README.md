@@ -1,16 +1,45 @@
-# React + Vite
+# 🍎 Apple MacBook Landing Page Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek recreation of Apple's MacBook landing page, built to practice modern animation techniques and 3D web technologies.
 
-Currently, two official plugins are available:
+[Live Demo](https://macbookclone.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 What's This?
 
-## React Compiler
+Ever wondered how Apple makes those smooth, buttery animations on their product pages? Yeah, me too. So I rebuilt one from scratch to learn GSAP, Three.js, and modern React patterns.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Built With
 
-## Expanding the ESLint configuration
+- **React** - Because components are life
+- **Vite** - Super fast dev server and builds
+- **GSAP** - The animation library that makes everything smooth
+- **Three.js** - For the 3D MacBook models
+- **Tailwind CSS** - Utility-first styling for rapid development
+- **JavaScript** - No TypeScript this time, keeping it simple
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Cool Stuff Inside
+
+- **Video Hero Section** - Full-screen video background with smooth transitions
+- **3D MacBook Models** - Interactive 3D models you can rotate and zoom
+- **Scroll Animations** - Everything animates as you scroll (the good kind, not the annoying kind)
+- **Bento Grid Layout** - That modern card-based layout everyone loves
+- **Smooth AF Animations** - Thanks to GSAP, everything feels buttery smooth
+- **Fully Responsive** - Looks great on phone, tablet, or desktop
+
+## 🚀 Quick Start
+```bash
+# Clone the repo
+git clone https://github.com/AxlGuillen/gsap_macbook_landing.git
+
+# Jump into the folder
+cd gsap_macbook_landing
+
+# Install dependencies
+npm install
+
+# Fire up the dev server
+npm run dev
+
+# Build for production
+npm run build
+```
