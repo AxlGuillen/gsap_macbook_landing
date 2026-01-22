@@ -1,0 +1,85 @@
+# Apple MacBook Landing Page Clone
+
+> A modern, interactive landing page showcasing Apple MacBook Pro, built with React, GSAP animations, and Three.js for 3D visualization.
+
+## About This Project
+
+This is a portfolio project created by Axl Guillen that demonstrates proficiency in:
+- Modern frontend development with React 19
+- Advanced animations using GSAP (GreenSock Animation Platform)
+- 3D web graphics with Three.js and React Three Fiber
+- Responsive design with Tailwind CSS
+- State management with Zustand
+- Build tooling with Vite
+
+## Project Purpose
+
+This landing page is a technical demonstration and learning project that recreates the smooth, premium feel of Apple's official product pages. It showcases skills in:
+- Scroll-triggered animations
+- 3D model rendering and interaction
+- Video integration
+- Responsive bento grid layouts
+- Performance optimization
+
+## Key Features
+
+1. **Hero Section**: Full-screen video background with smooth transitions
+2. **3D Product Viewer**: Interactive MacBook models (14" and 16") with rotation controls
+3. **Performance Section**: Animated statistics and feature highlights
+4. **Showcase Section**: Video-based feature demonstrations
+5. **Highlights Section**: Bento-style grid layout with key product features
+6. **Fully Responsive**: Optimized for mobile, tablet, and desktop
+
+## Technology Stack
+
+- React 19.2.0
+- Vite 7.2.4
+- GSAP 3.13.0
+- Three.js 0.181.2
+- @react-three/fiber 9.4.0
+- @react-three/drei 10.7.7
+- Tailwind CSS 4.1.17
+- Zustand 5.0.8
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Hero.jsx          - Video hero section
+│   ├── navbar.jsx        - Navigation component
+│   ├── ProductViewer.jsx - 3D model viewer
+│   ├── Performance.jsx   - Performance stats section
+│   ├── Showcase.jsx      - Video showcase section
+│   ├── Features.jsx      - Feature cards section
+│   ├── Highlights.jsx    - Bento grid highlights
+│   ├── footer.jsx        - Page footer
+│   ├── models/           - 3D MacBook model components
+│   └── three/            - Three.js utilities
+├── constants/            - App constants and data
+├── store/               - Zustand state management
+├── app.jsx              - Main application component
+└── main.jsx             - Entry point
+```
+
+## Live Demo
+
+Visit: https://macbookclone.netlify.app/
+
+## Source Code
+
+GitHub: https://github.com/AxlGuillen/gsap_macbook_landing
+
+## Author
+
+**Axl Guillen**
+- Frontend Developer specializing in interactive web experiences
+- Skills: React, Three.js, GSAP, TypeScript, Tailwind CSS
+
+## Contact
+
+For collaboration or inquiries about this project, please visit the GitHub repository.
+
+## Keywords
+
+React, Three.js, GSAP, MacBook, Apple, Landing Page, 3D Web, WebGL, Animations, Frontend Development, Portfolio, Interactive Design, Scroll Animations, Responsive Design, Vite, Tailwind CSS
